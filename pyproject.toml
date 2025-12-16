@@ -1,0 +1,12 @@
+[project]
+name = "desktop-pet"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pyqt5>=5.15.11",
+]
+
+[tool.uv]
+constraint-dependencies = ["pyqt5-qt5 <=5.15.2"]
